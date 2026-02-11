@@ -1,0 +1,1404 @@
+@font-face {
+    font-family: "Bebas Neue";
+    src: url("../FONTS/BebasNeue-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Satisfy";
+    src: url("../FONTS/Satisfy-Regular.ttf");
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    background-color: #EF5455;
+    overflow: hidden;
+}
+
+/* LOGIN PAGE */
+#allloginstuff {
+    height: min-content;
+    display: flex;
+    flex-direction: row;
+}
+
+#welcometexts {
+    display: inline;
+    margin: auto 0;
+    position: relative;
+    top: 100px;
+    width: min-content;
+}
+
+#welcometitle {
+    font-family: "Bebas Neue";
+    font-size: 80px;
+    color: #2B3252;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+    padding-left: 200px;
+    padding-top: 10px;
+    height: min-content;
+    width: 450px;
+}
+
+#welcomeplateShare {
+    position: relative;
+    bottom: 90px;
+    left: 200px;
+    font-family: 'Satisfy';
+    color: #FAD744;
+    padding: 0;
+    font-size: 100px;
+    margin: 0;
+    width: min-content;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#welcomemessage {
+    position: relative;
+    bottom: 60px;
+    margin: 0 20%;
+    width: 700px;
+    color: #2B3252;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+/* These CSS displays will be altered due to user actions such as clicking create a new account */
+
+#reginputs {
+    display: none;
+}
+
+#logininputs {
+    background-color: #2B3252;
+    position: relative;
+    top: 150px;
+    left: 250px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 30%;
+    height: 60vh;
+    border-radius: 30px;
+    border-style: solid;
+    border-color: #2B3252;
+    box-shadow: 5px 5px 1px #FAD744;
+}
+
+#loglabels {
+    position: relative;
+    left: 20px;
+    margin-top: 20px;
+}
+
+#logininputs input {
+    background-color: #FAD744;
+    height: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #FAD744;
+    text-align: justify;
+    text-align: start;
+}
+
+#logusername {
+    margin-top: 10px;
+    margin-inline: 20px;
+}
+
+#logpassword {
+    margin-top: 10px;
+    margin-inline: 20px;
+
+}
+
+#logininputs button {
+    margin: auto;
+    width: 150px;
+    height: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    z-index: 1;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+}
+
+#loginbutton {
+    background-color: #FAD744;
+    border-color: #FAD744;
+    color: #2B3252;
+
+}
+
+#changetoregistertext {
+    font-size: 19px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+#changetoregisterbutton {
+    background-color: #EF5455;
+    border-color: #EF5455;
+    color: #2B3252;
+}
+
+#logininputs label {
+    color: #EF5455;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#loginfooter {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    height: 60px;
+    width: 100%;
+    background-color: #2B3252;
+    color: #FAD744;
+    text-align: center;
+}
+
+#loginfooter ul {
+    list-style: none;
+    display: inline-flex;
+    justify-content: space-evenly;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    padding-top: 5px;
+}
+
+#languages {
+    float: left;
+}
+
+#terms {
+    float: right;
+    padding: 10px;
+}
+
+#loginfooter li {
+    padding-right: 15px;
+}
+
+/* END OF LOGIN PAGE */
+/* REGISTER PAGE */
+#reginputs {
+    background-color: #2B3252;
+    position: relative;
+    top: 50px;
+    left: 250px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 30%;
+    height: 80vh;
+    border-radius: 30px;
+    border-style: solid;
+    border-color: #2B3252;
+    z-index: 1;
+    box-shadow: 5px 5px 1px #FAD744;
+}
+
+#reginputs input {
+    background-color: #FAD744;
+    height: 40px;
+    width: 90%;
+    margin-inline: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #FAD744;
+    text-align: justify;
+    text-align: start;
+}
+
+#reglabels {
+    margin-top: 10px;
+    color: #EF5455;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-left: 20px;
+}
+
+#regbuttons {
+    margin-top: 10%;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+}
+
+#reginputs button {
+    color: #2B3252;
+    width: 40%;
+    height: 160%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    z-index: 1;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    margin-inline: 23px;
+}
+
+#registeraccount {
+    background-color: #EF5455;
+}
+
+#backtologinpage {
+    background-color: #FAD744;
+
+}
+
+/* END OF REGISTER PAGE */
+#allmain {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+#mainheader {
+    position: fixed;
+    margin: 0;
+    height: 15%;
+    width: 100%;
+    display: none;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#maintitle {
+    margin-bottom: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+}
+
+#maintitle h1 {
+    font-family: "Satisfy";
+    font-size: 80px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+    margin: 0 15px 0;
+}
+
+#maintitle h2 {
+    font-family: "Bebas Neue";
+    font-size: 50px;
+    color: #2B3252;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+    height: min-content;
+    margin: 0;
+    position: relative;
+    top: 30px;
+}
+
+#mainoptions {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+#searchdiv {
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 49px;
+    height: 30px;
+    width: 400px;
+    background-color: #2B3252;
+    border-radius: 15px;
+}
+
+#searchbar {
+    height: 60%;
+    width: 900%;
+    margin-left: 5px;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #2B3252;
+    background-color: #FAD744;
+    color: #2B3252;
+}
+
+#searchbutton {
+    height: 80%;
+    width: 10%;
+    margin-right: 5px;
+    border-radius: 1000px;
+    border-style: solid;
+    border-color: #2B3252;
+    background-color: #2B3252;
+}
+
+#mainoptions nav {
+    display: flex;
+    font-family: 'Bebas Neue';
+    font-size: 30px;
+    color: #2B3252;
+
+}
+
+#mainoptions ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+    margin: 45px 20px 20px;
+    padding: 0;
+    color: #2B3252;
+    -webkit-text-stroke-width: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+    z-index: 1;
+}
+
+#mainoptions li {
+    margin: 0 20px 0;
+    user-select: none;
+
+}
+
+/* HOME PAGE */
+#home {
+    position: fixed;
+    top: 100px;
+    margin-top: 2.5%;
+    display: none;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 75%;
+}
+
+#home h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    color: #FAD744;
+    justify-self: center;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+}
+#homeleft {
+    position: relative;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    width: 75%;
+    height: 100%;
+    margin: 2.5%;
+    border-radius: 50px;
+    background-color: #2B3252;
+    
+}
+#homeleft h1 {
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+#feed {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    height: 87%;
+    margin-top: 0%;
+    padding: 0;
+    background-color: #2B3252;
+    border-radius: 5px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+
+}
+#homeright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+    margin-right: 5%;
+    width: 25%;
+    height: 100%;
+}
+#hometop {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2.5%;
+    width: 100%;
+    height: 50%;
+    border-radius: 50px;
+    background-color: #2B3252;
+}
+.homerecipes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    min-height: 80%;
+    margin: 1% 0;
+    padding: 1%;
+    border-radius: 5px;
+    background-color: #EF5455;
+    overflow: auto;
+}
+
+.homerecipesimg {
+    width: 30%;
+    height: 99%;
+    border-radius: 5px;
+    border-width: 2px;
+    border-color: #2B3252;
+    border-style: solid;
+    background-image: url("");
+    background-size: cover;
+    
+}
+.homerecipesbody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    height: 99%;
+    margin: 0;
+    padding: 0;
+}
+.homerecipesbody h2, h3, h4{
+    margin: 0;
+    padding: 0;
+    font-family: "Bebas Neue";
+    font-size: 25px;
+    color: #2B3252;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+}
+.homerecipesbody p {
+    margin: 2%;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: #000000;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #000000;
+
+}
+
+#homebottom {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+    margin-top: 2.5%;
+    border-radius: 50px;
+    background-color: #2B3252;
+    overflow-y: auto;
+}
+
+#miniprofile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+}
+
+#miniprofile h1 {
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+
+#miniprofile img {
+    width: 100px;
+    height: 100px;
+    border-radius: 1000000%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #FAD744;
+}
+
+#miniprofile h2 {
+    font-family: "Bebas Neue";
+    font-size: 20px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+#rating {
+    height: min-content;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+}
+
+#userrating {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.starunchecked {
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #FAD744;
+    color: #2B3252;
+}
+
+.starchecked {
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #FAD744;
+    color: #FAD744;
+}
+
+#signout {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    width: 100%;
+    height: 50%;
+}
+#signout button {
+    margin: 2.5%;
+    width: 40%;
+    height: 30%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    background-color: #EF5455;
+
+}
+
+
+#homebottom li {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-family: "Bebas Neue";
+    font-size: 20px;
+    color: #FAD744;
+    width: 100%;
+    height: fit-content;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+}
+
+#homebottom ul {
+
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-between;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+#homebottom li {
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-between;
+}
+
+#homebottom img {
+    width: 50px;
+    height: 50px;
+    border-radius: 1000000%;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+    background-color: #FAD744;
+}
+
+/* END OF HOME PAGE */
+
+/* DISCOVER PAGE */
+
+#discover {
+    position: fixed;
+    top: 100px;
+    display: none;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 85%;
+}
+#discoverfeedcontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 95%;
+    height: 100%;
+    margin: 1%;
+    padding: 0;
+    background-color: #2B3252;
+    border-radius: 5px;
+}
+#discoverfeedcontainer h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 0;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+#discoverfeed {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    height: 90%;
+    margin-top: 0%;
+    padding: 0;
+    background-color: #2B3252;
+    border-radius: 5px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.discoverrecipes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    min-height: 80%;
+    margin: 1% 0;
+    padding: 1%;
+    border-radius: 5px;
+    background-color: #EF5455;
+    overflow: auto;
+}
+.discoverrecipesimg {
+    width: 30%;
+    height: 99%;
+    border-radius: 5px;
+    border-width: 2px;
+    border-color: #2B3252;
+    border-style: solid;
+    background-image: url("");
+    background-size: cover;
+}
+.discoverrecipesbody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    height: 99%;
+    margin: 0;
+    padding: 0;
+}
+.discoverrecipesbody h2, h3, h4{
+    margin: 0;
+    padding: 0;
+    font-family: "Bebas Neue";
+    font-size: 25px;
+    color: #2B3252;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+}
+.discoverrecipesbody p {
+    margin: 2%;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: #000000;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #000000;
+
+}
+
+/* END OF DISCOVER PAGE */
+
+/* MY RECIPES */
+#myrecipes {
+    position: fixed;
+    top: 100px;
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 85%;
+    padding: 0;
+}
+
+#myrecipescontainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 20px;
+    width: 95%;
+    height: 100%;
+}
+
+#myrecipescontainer h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 0;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#myrecipesright h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    color: #2B3252;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#myrecipesleft {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    margin: 0px;
+    background-color: #2B3252;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 50px;
+}
+
+#myrecipesright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    margin: 0px;
+}
+
+#myrecipesright label {
+    font-family: "Bebas Neue";
+    font-size: 20px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#myrecipesright input {
+    background-color: #FAD744;
+    height: 30px;
+    width: 80%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #2B3252;
+    text-align: justify;
+    text-align: start;
+}
+
+#myrecipesright textarea {
+    background-color: #FAD744;
+    height: 20%;
+    width: 80%;
+    resize: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #2B3252;
+    text-align: justify;
+    text-align: start;
+}
+
+#myrecipesright button {
+    margin-top: 10px;
+    width: 150px;
+    height: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    z-index: 1;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    background-color: greenyellow;
+}
+#myrecipelist {
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    height: 87%;
+    margin-top: 0%;
+    padding: 0;
+    background-color: #2B3252;
+    border-radius: 5px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+
+}
+.myrecipes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    min-height: 80%;
+    margin: 1% 0;
+    padding: 1%;
+    border-radius: 5px;
+    background-color: #EF5455;
+    overflow: auto;
+}
+
+.myrecipesimg {
+    width: 30%;
+    height: 99%;
+    border-radius: 5px;
+    background-image: url("");
+    background-size: cover;
+}
+.myrecipesbody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    height: 99%;
+    margin: 0;
+    padding: 0;
+}
+.myrecipesbody h2, h3, h4{
+    margin: 0;
+    padding: 0;
+    font-family: "Bebas Neue";
+    font-size: 25px;
+    color: #2B3252;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+}
+.myrecipesbody p {
+    margin: 2%;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: #000000;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #000000;
+
+}
+/* END OF MY RECIPES */
+
+/* MY PROFILE */
+#myprofile {
+    position: fixed;
+    top: 100px;
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 85%;
+    padding: 0;
+
+}
+
+#myprofilecontainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 90%;
+    height: 90%;
+}
+
+#myprofileleft {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    background-color: #2B3252;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 50px;
+    margin-right: 1%;
+}
+
+#myprofilelefttop {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#myprofilelefttop h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+}
+
+#myprofilelefttop img {
+    width: 30%;
+    height: 70%;
+    background-color: #FAD744;
+    border-radius: 1000000%;
+}
+
+#myprofileleftbottom {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+#myprofileleftbottom h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-left: 10%;
+    margin-top: 2%;
+    margin-bottom: 10px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+    width: fit-content;
+}
+
+#myprofileleftbottom p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    margin-left: 10%;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-top: 0;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #2B3252;
+    width: fit-content;
+}
+
+#mypasscontainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#mypasscontainer button {
+    font-size: 30px;
+    color: #FAD744;
+    background-color: #2B3252;
+    border-width: 0;
+    float: right;
+    margin: 0 10%;
+}
+
+#myprofileright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    background-color: #2B3252;
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 50px;
+    margin-left: 1%;
+}
+
+#myprofileright h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 0;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#myprofileright h2 {
+    font-family: "Bebas Neue";
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 0;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#myprofileright h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif "";
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#myprofilesettings {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: fit-content;
+}
+
+#myprofileright button {
+    margin: 2%;
+    width: 150px;
+    height: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    background-color: yellow;
+}
+
+/* Start of change pfp */
+#changepfpwindow {
+    position: fixed;
+    margin: 5%;
+    background-color: #2B3252;
+    width: 80%;
+    height: 80%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 50px;
+}
+
+#changepfpstuff {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 30%;
+}
+
+#changepfpstuff h1 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#changepfpinputlabel {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#uploadimg {
+    width: 10%;
+    height: 100%;
+    background-color: #FAD744;
+    border-radius: 9px;
+    border-width: 2px;
+    border-style: solid;
+}
+
+#changepfpstuff input {
+    display: none;
+}
+
+#changepfpcontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+
+}
+
+#changepfpbackbutton {
+    position: fixed;
+    left: 12%;
+    top: 15%;
+    color: #EF5455;
+}
+
+#pfppreviewdiv {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+}
+
+#changepfpbutton {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 140px;
+    height: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    background-color: yellow;
+}
+
+#pfppreview {
+    margin: 0;
+    width: 30%;
+    height: 90%;
+    border-width: 5px;
+    border-style: solid;
+    border-radius: 50px;
+    background-color: #FAD744;
+}
+
+/* End of changepfp */
+/* Start of changecontactdetails */
+#changecontactwindow {
+    position: fixed;
+    margin: 5%;
+    background-color: #2B3252;
+    width: 80%;
+    height: 80%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 50px;
+}
+
+#changecontactbackbutton {
+    position: fixed;
+    left: 12%;
+    top: 15%;
+    color: #EF5455;
+}
+
+#changecontactstuff {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+#changecontactstuff h1 {
+    font-family: "Bebas Neue";
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#changecontactstuff label {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+
+#changecontactstuff input {
+    background-color: #FAD744;
+    height: 30px;
+    width: 60%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #000000;
+    text-align: justify;
+    text-align: start;
+}
+
+#changecontactstuff button {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 150px;
+    height: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    background-color: #FAD744;
+}
+
+/* End of changecontactdetails */
+/* Start of changepassword */
+#changepasswindow {
+    position: fixed;
+    margin: 5%;
+    background-color: #2B3252;
+    width: 80%;
+    height: 80%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 50px;
+}
+
+#changepassbackbutton {
+    position: fixed;
+    left: 12%;
+    top: 15%;
+    color: #EF5455;
+}
+#changepassstuff {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+#changepassstuff h1 {
+    font-family: "Bebas Neue";
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+#changepassstuff label {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+#changepassstuff input {
+    background-color: #FAD744;
+    height: 30px;
+    width: 60%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #000000;
+    text-align: justify;
+    text-align: start;
+}
+#changepassstuff button {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 150px;
+    height: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    background-color: #FAD744;
+}
+/* End of changepassword */
+/* Start of deleteaccount */
+#deleteaccountwindow {
+    position: fixed;
+    margin: 5%;
+    background-color: #2B3252;
+    width: 80%;
+    height: 80%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+    border-radius: 50px;
+}
+#deleteaccountbackbutton {
+    position: fixed;
+    left: 12%;
+    top: 15%;
+    color: #EF5455;
+}
+#deleteaccountstuff {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+#deleteaccountstuff h1 {
+    font-family: "Bebas Neue";
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+#deleteaccountstuff h2 {
+    font-family: "Bebas Neue";
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #FAD744;
+    -webkit-text-stroke: 0.1px;
+    -webkit-text-stroke-color: #FAD744;
+}
+#deleteaccountstuff button {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 150px;
+    height: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+}
+#deleteaccountbutton {
+    background-color: red;
+}
+#canceldeleteaccountbutton {
+    background-color: #FAD744;
+}
+/* End of deleteaccount */
+/* END OF MY PROFILE */

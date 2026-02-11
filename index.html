@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./CSS/index.css">
+    <title>PlateShare</title>
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+    <div class="loginpage" id="allloginstuff">
+        <div class="loginpage" id="welcometexts">
+            <h1 id="welcometitle">Welcome to</h1>
+            <h2 id="welcomeplateShare">PlateShare</h2>
+            <h3 id="welcomemessage">PlateShare enables you to connect with culinary enthusiasts near and far.</h3>
+        </div>
+        <div class="loginpage" id="logininputs">
+            <label for="logusername" id="loglabels">Email Address or Username</label>
+            <input type="text" id="logusername" placeholder="Enter email address or username here">
+            <label for="logpassword" id="loglabels">Password</label>
+            <input type="text" id="logpassword" placeholder="Enter password here">
+            <button id="loginbutton" onclick="login()">Login</button>
+            <label for="changetoregisterbutton" id="changetoregistertext">Don't have an account?</label>
+            <button id="changetoregisterbutton" onclick="fromlogintoreg()">Create a new account</button>
+            <!-- Here is the login window where an existing user will login with their credentials (username and password) and send them to their home page -->
+        </div>
+        <!-- REGISTER -->
+        <div class="regpage" id="reginputs">
+            <label for="regusername" id="reglabels">Username</label>
+            <input type="text" id="regusername" placeholder="Enter your chosen username here">
+            <label for="regemail" id="reglabels">Email Address </label>
+            <input type="email" id="regemail" placeholder="Enter your email address here">
+            <label for="regpassword" id="reglabels">Password</label>
+            <input type="password" id="regpassword" placeholder="Enter your password here">
+            <label for="regconfirmpass" id="reglabels">Confirm Password</label>
+            <input type="password" id="regconfirmpass" placeholder="Confirm your password here">
+            <label for="regphone" id="reglabels">Telephone Number</label>
+            <input type="tel" id="regphone" placeholder="Enter your phone number here">
+            <label for="regage" id="reglabels">Age</label>
+            <input type="number" id="regage" placeholder="Enter your age here">
+            <div id="regbuttons">
+                <!-- Here we just replace the login window with the register window with inputs where we will retrieve the user's details and make a new user object -->
+                <button id="registeraccount" onclick="register()">Create your account!</button>
+                <button id="backtologinpage" onclick="fromregtologin()">Login</button>
+            </div>
+        </div>
+        <!-- END OF REGISTER -->
+        <footer class="loginpage" id="loginfooter">
+            <ul id="languages">
+                <!-- this is the footer that will show the languages and the terms and conditions available to the user -->
+                <li>English (UK)</li>
+                <li>Polski</li>
+                <li>Español</li>
+                <li>Français</li>
+                <li>Italiano</li>
+                <li>Lietuvių</li>
+                <li>Română</li>
+                <li>中文(简体)</li>
+                <li>Português</li>
+                <li>Deutsch</li>
+                <li>العربي</li>
+            </ul>
+            <ul id="terms">
+                <li>Cookies</li>
+                <li>Terms & Conditions</li>
+                <li>Help</li>
+
+            </ul>
+        </footer>
+        <!-- END OF LOGIN PAGE -->
+    </div>
+
+    <div class="main" id="allmain">
+        <header class="main" id="mainheader">
+            <div id="maintitle">
+                <h1>PlateShare</h1>
+                <h2 id="currentpage">Home</h2>
+            </div>
+            <div id="mainoptions">
+                <div id="searchdiv">
+                    <input type="text" id="searchbar" placeholder="Search for recipes, users, etc.">
+                    <button id="searchbutton" onclick="search()">&#128270;</button>
+                </div>
+                <nav>
+                    <ul>
+                        <li onclick="home()" onmouseover="this.style.color= 'yellow';"
+                            onmouseout="this.style.color='#2B3252';">Home</li>
+                        <li onclick="discover()" onmouseover="this.style.color= 'yellow';"
+                            onmouseout="this.style.color='#2B3252';">Discover</li>
+                        <li onclick="myrecipes()" onmouseover="this.style.color= 'yellow';"
+                            onmouseout="this.style.color='#2B3252';">My Recipes</li>
+                        <li onclick="myprofile()" onmouseover="this.style.color= 'yellow';"
+                            onmouseout="this.style.color='#2B3252';">Profile</li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div class="homepage" id="home">
+            <div class="homepage" id="homeleft">
+                <h1>Feed</h1>
+                <div id="feed">
+                    <div class="homerecipes">
+                    <div class="homerecipesimg">
+                    </div>
+                    <div class="homerecipesbody">
+                        <h1 id="homerecipename">Recipe Name</h1>
+                        <h2>Cuisine</h2>
+                        <p id="homerecipecuisine">Cuisine</p>
+                        <h3>Prep/Cook Time</h3>
+                        <p id="homerecipeprep">Prepcooktime</p>
+                        <h4>Ingredients</h4>
+                        <p id="homerecipeingredients">Ingredients</p>
+                        <h4>Cooking Instructions</h4>
+                        <p id="homerecipeinstructions">Cooking Instructions</p>
+                        <h4>Author</h4>
+                        <p id="homerecipeauthor">Author</p>
+                    </div>
+                    </div>
+                    <div class="homerecipes">
+                    </div>
+                    <div class="homerecipes">
+                    </div>
+                </div>
+            </div>
+            <div id="homeright">
+                <div class="homepage" id="hometop">
+                    <div id="miniprofile">
+                        <h1 id="signedinuser"></h1>
+                        <img src="./IMAGES/default.png" alt="Profile picture of user" id="signedinuserpfp">
+                        
+                    </div>
+                    <div id="signout">
+                        <button onclick="myrecipes();">Submit a recipe</button>
+                        <button id="signoutbutton" onclick="signout()">Sign out</button>
+                    </div>
+                </div>
+                <div class="homepage" id="homebottom">
+                    <h1>Following</h1>
+                    <ul id="followinglist">
+                        <li><img src="" id="followingimg"><p id="followingname">Name</p></li>
+                        
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+        <!-- DISCOVER PAGE -->
+        <div class="discoverpage" id="discover">
+            <DIV class="discoverpage" id="discoverfeedcontainer">
+                <h1>Discover</h1>
+                <div id="discoverfeed">
+                    
+                    <!-- THIS CODE WILL NOT SHOW AND IS INCLUDED BECUASE THIS IS AN EXAMPLE OF THE HTML STRUCTURE THAT WILL BE SHOWN BY THE JAVASCRIPT -->
+                    <div class="discoverrecipes">
+                        <div class="discoverrecipesimg">
+                        </div>
+                        <div class="discoverrecipesbody">
+                            <h1 id="discoverrecipename">Recipe Name</h1>
+                            <h2>Cuisine</h2>
+                            <p id="discoverrecipecuisine">Cuisine</p>
+                            <h3>Prep/Cook Time</h3>
+                            <p id="discoverrecipetime">Prepcooktime</p>
+                            <h4>Ingredients</h4>
+                            <p id="discoverrecipeingredients">Ingredients</p>
+                            <h4>Cooking Instructions</h4>
+                            <p id="discoverrecipedescription">Cooking Instructions</p>
+                            <h4>Author</h4>
+                            <p id="discoverrecipeauthor">Author</p>
+                        </div>
+                    </div>
+
+                </div>
+            </DIV>
+        </div>
+        <!-- END OF DICOVER PAGE -->
+        <!-- MYRECIPES PAGE -->
+        <div class="myrecipespage" id="myrecipes">
+            <div class="myrecipespage" id="myrecipescontainer">
+                <div id="myrecipesleft">
+                    <h1>My recipes:</h1>
+                    <div id="myrecipelist">
+
+
+                    </div>
+                </div>
+                <div id="myrecipesright">
+                    <h1>Submit a new recipe:</h1>
+
+                    <label class="recipesubmissionlabels" for="chooserecipeimage">Choose an image:</label>
+                    <input id="chooserecipeimage" type="file" name="photo" accept=".jpg, .jpeg, .png">
+
+                    <label class="recipesubmissionlabels" for="myrecipename">Recipe Name:</label>
+                    <input type="text" id="myrecipenameinput" placeholder="Enter recipe name here">
+
+                    <label class="recipesubmissionlabels" for="myrecipecuisine">Cuisine:</label>
+                    <input type="text" id="myrecipecuisineinput" placeholder="Enter cuisine here">
+
+                    <label class="recipesubmissionlabels" for="myrecipetime">Cook/Prep time:</label>
+                    <input type="number" id="myrecipetimeinput" placeholder="Enter time here (minutes)">
+
+                    <label class="recipesubmissionlabels" for="myrecipeingredients">Ingredients:</label>
+                    <textarea id="myrecipeingredientsinput" placeholder="Enter ingredients here"></textarea>
+
+                    <label class="recipesubmissionlabels" for="myrecipecooking">Cooking Instructions:</label>
+                    <textarea id="myrecipedescriptioninput" placeholder="Enter cooking instructions here"></textarea>
+
+                    <button id="submitmyrecipe" onclick="submitrecipe()">Submit</button>
+
+
+                </div>
+            </div>
+        </div>
+        <!-- END OF MY RECIPES PAGE -->
+        <!-- MYPROFILE -->
+        <div class="myprofilepage" id="myprofile">
+            <div class="myprofilepage" id="myprofilecontainer">
+                <div id="changepfpwindow">
+                    <h1 id="changepfpbackbutton" onclick="closechangepfp()">←</h1>
+                    <div id="changepfpcontainer">
+                        <div id="changepfpstuff">
+                            <h1>Change Profile Picture</h1>
+                            <label for="changepfpinput"></label>
+                            <label for="changepfpinput" id="changepfpinputlabel"><img src="./IMAGES/upload.png"
+                                    id="uploadimg"></label>
+                            <input type="file" id="changepfpinput" accept=".jpg, .jpeg, .png"
+                                onchange="showPreview(event);">
+                            <button id="changepfpbutton" onclick="changepfp()">Change</button>
+                        </div>
+                        <div id="pfppreviewdiv">
+                            <img src="" id="pfppreview">
+                        </div>
+                    </div>
+                </div>
+                <div id="changecontactwindow">
+                    <h1 id="changecontactbackbutton" onclick="closechangecontact()">←</h1>
+                    <div id="changecontactstuff">
+                        <h1>Change Contact Details</h1>
+                            <!-- We check if the new emails are already in use or not and set them if not -->
+                            <label for="changeemail" id="changecontactlabel">Email:</label>
+                            <input type="email" id="changeemail" placeholder="Enter new email here">
+                            <label for="changephone" id="changecontactlabel">Phone Number:</label>
+                            <input type="tel" id="changephone" placeholder="Enter new phone number here">
+                            <button id="changecontactbutton" onclick="changecontact()">Change</button>
+                    </div>
+                </div>
+                <div id="changepasswindow">
+                    <h1 id="changepassbackbutton" onclick="closechangepass()">←</h1>
+                    <div id="changepassstuff">
+                        <h1>Change Password</h1>
+                        <!--    WE HAVE THE USER VERIFY THEMSELVES WITH THEIR OLD PASS AND THEN HAVE THEM CONFOIRM THEIR NEW PASS TO MAKE SURE THAT THEY HAVE INPUTTED IT CORRECTLY -->
+                        <label for="oldpass" id="changepasslabel">Old Password:</label>
+                        <input type="password" id="oldpass" placeholder="Enter old password here">
+                        <label for="newpass" id="changepasslabel">New Password:</label>
+                        <input type="password" id="newpass" placeholder="Enter new password here">
+                        <label for="confirmpass" id="changepasslabel">Confirm New Password:</label>
+                        <input type="password" id="confirmpass" placeholder="Confirm new password here">
+                        <button id="changepassbutton" onclick="changepass()">Change</button>
+                    </div>
+                </div>
+                <div id="deleteaccountwindow">
+                    <h1 id="deleteaccountbackbutton" onclick="closedeleteaccount()">←</h1>
+                    <div id="deleteaccountstuff">   
+                        <h1>Delete Account</h1>
+                        <h2>Are you sure you want to delete your account? This action cannot be undone.</h2>
+                        <div>
+                            <button id="deleteaccountbutton" onclick="deleteaccount()">Delete</button>
+                            <button id="canceldeleteaccountbutton" onclick="closedeleteaccount()">Cancel</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="myprofileleft">
+                    <div id="myprofilelefttop">
+                        <h1 id="myprofileloggedinuser">Logged in User</h1>
+                        <img src="./IMAGES/default.png" alt="mypfp" id="mypfp">
+                    </div>
+                    <div id="myprofileleftbottom">
+                        <h1>Email:</h1>
+                        <p id="myemail">testemail</p>
+                        <h1>Phone Number:</h1>
+                        <p id="myphone">testphone</p>
+                        <h1>Password:</h1>
+                        <div id="mypasscontainer">
+                            <p id="mypass">testpass</p>
+                            <button onclick="showpassword()">&#128065;</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="myprofileright">
+                    <h1>Statistics:</h1>
+                    <h2>Recipes submitted:</h2>
+                    <h3 id="myrecipesubmitted">0</h3>
+                    <h2>Following:</h2>
+                    <h3 id="myfollowing">0</h3>
+                    <h2>Recipes liked:</h2>
+                    <h3 id="myrecipesliked">0</h3>
+                    <h2>Rating:</h2>
+                    <div id="rating">
+                        <p class="starchecked" id="myuserrating">★</p>
+                        <p class="starchecked" id="myuserrating">★</p>
+                        <p class="starchecked" id="myuserrating">★</p>
+                        <p class="starunchecked" id="myuserrating">★</p>
+                        <p class="starunchecked" id="myuserrating">★</p>
+                    </div>
+                    <h1>Settings:</h1>
+                    <div id="myprofilesettings">
+                        <button id="mychangepfp" onclick="showchangepfp()">Change profile picture</button>
+                        <button id="mychangecontacts" onclick="showchangecontact();">Change contact details</button>
+                        <button id="mychangepassword" onclick="showchangepass();">Change password</button>
+                        <button id="mydeleteaccount" style="background-color: red;" onclick="showdeleteaccount();">Delete account</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- END OF MYPROFILE -->
+    </div>
+</body>
+<script src="./JS/script.js"></script>
+
+</html>
